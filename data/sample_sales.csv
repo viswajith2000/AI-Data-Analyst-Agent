@@ -1,0 +1,51 @@
+order_id,order_date,region,product,category,units,unit_price,revenue
+1001,2025-01-08,South,Wireless Mouse,Electronics,40,650,26000
+1002,2025-01-15,North,Office Chair,Furniture,12,4500,54000
+1003,2025-01-22,West,Laptop Stand,Electronics,25,1200,30000
+1004,2025-01-29,East,Desk Lamp,Furniture,30,850,25500
+1005,2025-02-05,South,Mechanical Keyboard,Electronics,18,3200,57600
+1006,2025-02-12,North,Monitor 24in,Electronics,10,9500,95000
+1007,2025-02-19,West,Bookshelf,Furniture,8,6200,49600
+1008,2025-02-26,East,Wireless Mouse,Electronics,55,650,35750
+1009,2025-03-05,South,Office Chair,Furniture,15,4500,67500
+1010,2025-03-12,North,USB-C Hub,Electronics,42,1800,75600
+1011,2025-03-19,West,Desk Lamp,Furniture,22,850,18700
+1012,2025-03-26,East,Monitor 24in,Electronics,14,9500,133000
+1013,2025-04-02,South,Laptop Stand,Electronics,35,1200,42000
+1014,2025-04-09,North,Bookshelf,Furniture,11,6200,68200
+1015,2025-04-16,West,Mechanical Keyboard,Electronics,20,3200,64000
+1016,2025-04-23,East,Office Chair,Furniture,9,4500,40500
+1017,2025-04-30,South,USB-C Hub,Electronics,38,1800,68400
+1018,2025-05-07,North,Wireless Mouse,Electronics,60,650,39000
+1019,2025-05-14,West,Monitor 24in,Electronics,12,9500,114000
+1020,2025-05-21,East,Desk Lamp,Furniture,28,850,23800
+1021,2025-05-28,South,Bookshelf,Furniture,7,6200,43400
+1022,2025-06-04,North,Mechanical Keyboard,Electronics,24,3200,76800
+1023,2025-06-11,West,Office Chair,Furniture,16,4500,72000
+1024,2025-06-18,East,Laptop Stand,Electronics,30,1200,36000
+1025,2025-06-25,South,Monitor 24in,Electronics,11,9500,104500
+1026,2025-07-02,North,Desk Lamp,Furniture,35,850,29750
+1027,2025-07-09,West,USB-C Hub,Electronics,45,1800,81000
+1028,2025-07-16,East,Wireless Mouse,Electronics,48,650,31200
+1029,2025-07-23,South,Office Chair,Furniture,13,4500,58500
+1030,2025-07-30,North,Bookshelf,Furniture,10,6200,62000
+1031,2025-08-06,West,Mechanical Keyboard,Electronics,22,3200,70400
+1032,2025-08-13,East,Monitor 24in,Electronics,15,9500,142500
+1033,2025-08-20,South,Laptop Stand,Electronics,28,1200,33600
+1034,2025-08-27,North,Desk Lamp,Furniture,26,850,22100
+1035,2025-09-03,West,Wireless Mouse,Electronics,52,650,33800
+1036,2025-09-10,East,Office Chair,Furniture,14,4500,63000
+1037,2025-09-17,South,USB-C Hub,Electronics,40,1800,72000
+1038,2025-09-24,North,Monitor 24in,Electronics,13,9500,123500
+1039,2025-10-01,West,Bookshelf,Furniture,9,6200,55800
+1040,2025-10-08,East,Mechanical Keyboard,Electronics,26,3200,83200
+1041,2025-10-15,South,Desk Lamp,Furniture,32,850,27200
+1042,2025-10-22,North,Laptop Stand,Electronics,33,1200,39600
+1043,2025-10-29,West,Office Chair,Furniture,17,4500,76500
+1044,2025-11-05,East,Monitor 24in,Electronics,18,9500,171000
+1045,2025-11-12,South,Wireless Mouse,Electronics,65,650,42250
+1046,2025-11-19,North,USB-C Hub,Electronics,50,1800,90000
+1047,2025-11-26,West,Mechanical Keyboard,Electronics,28,3200,89600
+1048,2025-12-03,East,Bookshelf,Furniture,12,6200,74400
+1049,2025-12-10,South,Office Chair,Furniture,19,4500,85500
+1050,2025-12-17,North,Monitor 24in,Electronics,16,9500,152000
